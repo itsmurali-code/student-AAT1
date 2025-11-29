@@ -1,0 +1,67 @@
+/* 1. General Layout */
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Full height of the screen */
+}
+
+/* 2. Header Styling */
+.header {
+  background-color: #282c34;
+  color: white;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* 3. Student List Grid (Flexbox) */
+.student-container {
+  display: flex;
+  flex-wrap: wrap; /* Allows cards to wrap to the next line */
+  justify-content: center; /* Centers cards */
+  gap: 20px; /* Space between cards */
+  padding: 40px;
+  flex-grow: 1; /* Pushes footer to bottom */
+}
+
+/* 4. Individual Student Card */
+.student-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  width: 200px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background-color: #f9f9f9;
+  transition: transform 0.2s; /* Smooth hover effect */
+}
+
+/* Hover Effect */
+.student-card:hover {
+  transform: translateY(-5px);
+  border-color: #007bff;
+}
+
+/* 5. Button Styling */
+button {
+  background-color: #007bff; /* Blue */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #0056b3; /* Darker Blue */
+}
+
+/* 6. Footer Styling */
+.footer {
+  background-color: #eee;
+  padding: 15px;
+  margin-top: auto;
+  border-top: 1px solid #ccc;
+}
